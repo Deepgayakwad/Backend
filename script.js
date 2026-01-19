@@ -1,5 +1,6 @@
-const info = require("./export_directory");
-console.log(info);
 
-console.log(info[0]);
-console.log(info[0].name);
+export const sum = (a,b) => a + b;
+export const mult = (a,b) => a*b;
+export const PI = 3.14;
+
+
